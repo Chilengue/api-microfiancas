@@ -1,0 +1,200 @@
+microfinancas-api/
+│
+├── pom.xml
+├── mvnw
+├── mvnw.cmd
+│
+├── src/
+│   ├── main/
+│   │   ├── java/
+│   │   │   └── com/
+│   │   │       └── microfinancas/
+│   │   │           └── api/
+│   │   │               │
+│   │   │               ├── MicrofinancasApplication.java
+│   │   │               │
+│   │   │               ├── config/
+│   │   │               │   ├── SecurityConfig.java
+│   │   │               │   ├── JwtConfig.java
+│   │   │               │   ├── CorsConfig.java
+│   │   │               │   ├── DatabaseConfig.java
+│   │   │               │   └── SwaggerConfig.java
+│   │   │               │
+│   │   │               ├── controller/
+│   │   │               │   ├── AuthController.java
+│   │   │               │   ├── ClienteController.java
+│   │   │               │   ├── EmprestimoController.java
+│   │   │               │   ├── PagamentoController.java
+│   │   │               │   ├── RelatorioController.java
+│   │   │               │   ├── DashboardController.java
+│   │   │               │   ├── UsuarioController.java
+│   │   │               │   └── AtivacaoController.java
+│   │   │               │
+│   │   │               ├── model/
+│   │   │               │   ├── entity/
+│   │   │               │   │   ├── Cliente.java
+│   │   │               │   │   ├── Emprestimo.java
+│   │   │               │   │   ├── Pagamento.java
+│   │   │               │   │   ├── PagamentoDiario.java
+│   │   │               │   │   ├── HistoricoCliente.java
+│   │   │               │   │   ├── Usuario.java
+│   │   │               │   │   ├── Empresa.java
+│   │   │               │   │   ├── Configuracao.java
+│   │   │               │   │   ├── ChaveAtivacao.java
+│   │   │               │   │   └── AtivacaoSistema.java
+│   │   │               │   │
+│   │   │               │   ├── enums/
+│   │   │               │   │   ├── StatusCliente.java
+│   │   │               │   │   ├── StatusEmprestimo.java
+│   │   │               │   │   ├── TipoEmprestimo.java
+│   │   │               │   │   ├── TipoJuros.java
+│   │   │               │   │   ├── FormaPagamento.java
+│   │   │               │   │   └── RoleUsuario.java
+│   │   │               │   │
+│   │   │               │   └── dto/
+│   │   │               │       ├── request/
+│   │   │               │       │   ├── ClienteRequest.java
+│   │   │               │       │   ├── EmprestimoRequest.java
+│   │   │               │       │   ├── PagamentoRequest.java
+│   │   │               │       │   ├── LoginRequest.java
+│   │   │               │       │   └── AtivacaoRequest.java
+│   │   │               │       │
+│   │   │               │       └── response/
+│   │   │               │           ├── ClienteResponse.java
+│   │   │               │           ├── EmprestimoResponse.java
+│   │   │               │           ├── PagamentoResponse.java
+│   │   │               │           ├── LoginResponse.java
+│   │   │               │           ├── DashboardResponse.java
+│   │   │               │           └── RelatorioResponse.java
+│   │   │               │
+│   │   │               ├── repository/
+│   │   │               │   ├── ClienteRepository.java
+│   │   │               │   ├── EmprestimoRepository.java
+│   │   │               │   ├── PagamentoRepository.java
+│   │   │               │   ├── PagamentoDiarioRepository.java
+│   │   │               │   ├── HistoricoClienteRepository.java
+│   │   │               │   ├── UsuarioRepository.java
+│   │   │               │   ├── EmpresaRepository.java
+│   │   │               │   ├── ConfiguracaoRepository.java
+│   │   │               │   ├── ChaveAtivacaoRepository.java
+│   │   │               │   └── AtivacaoSistemaRepository.java
+│   │   │               │
+│   │   │               ├── service/
+│   │   │               │   ├── ClienteService.java
+│   │   │               │   ├── EmprestimoService.java
+│   │   │               │   ├── PagamentoService.java
+│   │   │               │   ├── RelatorioService.java
+│   │   │               │   ├── DashboardService.java
+│   │   │               │   ├── AuthService.java
+│   │   │               │   ├── UsuarioService.java
+│   │   │               │   ├── AtivacaoService.java
+│   │   │               │   ├── JwtService.java
+│   │   │               │   └── CalculadoraFinanceiraService.java
+│   │   │               │
+│   │   │               ├── service/
+│   │   │               │   └── impl/
+│   │   │               │       ├── ClienteServiceImpl.java
+│   │   │               │       ├── EmprestimoServiceImpl.java
+│   │   │               │       ├── PagamentoServiceImpl.java
+│   │   │               │       └── RelatorioServiceImpl.java
+│   │   │               │
+│   │   │               ├── security/
+│   │   │               │   ├── JwtAuthenticationFilter.java
+│   │   │               │   ├── JwtAuthenticationEntryPoint.java
+│   │   │               │   ├── UserDetailsServiceImpl.java
+│   │   │               │   └── SecurityUtils.java
+│   │   │               │
+│   │   │               ├── exception/
+│   │   │               │   ├── BusinessException.java
+│   │   │               │   ├── ResourceNotFoundException.java
+│   │   │               │   ├── UnauthorizedException.java
+│   │   │               │   ├── GlobalExceptionHandler.java
+│   │   │               │   └── ErrorResponse.java
+│   │   │               │
+│   │   │               ├── util/
+│   │   │               │   ├── CalculadoraFinanceira.java
+│   │   │               │   ├── DateUtils.java
+│   │   │               │   ├── NumberUtils.java
+│   │   │               │   ├── ExcelExporter.java
+│   │   │               │   └── PdfGenerator.java
+│   │   │               │
+│   │   │               ├── validator/
+│   │   │               │   ├── ClienteValidator.java
+│   │   │               │   ├── EmprestimoValidator.java
+│   │   │               │   └── PagamentoValidator.java
+│   │   │               │
+│   │   │               ├── scheduler/
+│   │   │               │   ├── AtualizacaoStatusScheduler.java
+│   │   │               │   ├── NotificacaoScheduler.java
+│   │   │               │   └── BackupScheduler.java
+│   │   │               │
+│   │   │               ├── listener/
+│   │   │               │   ├── ClienteListener.java
+│   │   │               │   ├── EmprestimoListener.java
+│   │   │               │   └── PagamentoListener.java
+│   │   │               │
+│   │   │               ├── constants/
+│   │   │               │   ├── Mensagens.java
+│   │   │               │   ├── Roles.java
+│   │   │               │   └── Configuracoes.java
+│   │   │               │
+│   │   │               └── annotations/
+│   │   │                   ├── ValidNuit.java
+│   │   │                   ├── ValidTelefone.java
+│   │   │                   └── ValidEmail.java
+│   │   │
+│   │   └── resources/
+│   │       ├── application.properties
+│   │       ├── application-dev.properties
+│   │       ├── application-prod.properties
+│   │       ├── application-test.properties
+│   │       │
+│   │       ├── db/
+│   │       │   ├── migration/
+│   │       │   │   ├── V1__create_tables.sql
+│   │       │   │   ├── V2__insert_initial_data.sql
+│   │       │   │   └── V3__add_indexes.sql
+│   │       │   └── data/
+│   │       │       └── clientes_sample.csv
+│   │       │
+│   │       ├── static/
+│   │       │   └── assets/
+│   │       │       ├── images/
+│   │       │       └── css/
+│   │       │
+│   │       ├── templates/
+│   │       │   ├── emails/
+│   │       │   │   ├── ativacao.html
+│   │       │   │   ├── notificacao.html
+│   │       │   │   └── relatorio.html
+│   │       │   └── reports/
+│   │       │       └── recibo_template.html
+│   │       │
+│   │       └── logback-spring.xml
+│   │
+│   └── test/
+│       └── java/
+│           └── com/
+│               └── microfinancas/
+│                   └── api/
+│                       ├── controller/
+│                       │   ├── ClienteControllerTest.java
+│                       │   └── EmprestimoControllerTest.java
+│                       │
+│                       ├── service/
+│                       │   ├── ClienteServiceTest.java
+│                       │   ├── EmprestimoServiceTest.java
+│                       │   └── CalculadoraFinanceiraTest.java
+│                       │
+│                       ├── repository/
+│                       │   ├── ClienteRepositoryTest.java
+│                       │   └── EmprestimoRepositoryTest.java
+│                       │
+│                       └── integration/
+│                           └── ApiIntegrationTest.java
+│
+├── .gitignore
+├── README.md
+├── docker-compose.yml
+├── Dockerfile
+└── .env.example
